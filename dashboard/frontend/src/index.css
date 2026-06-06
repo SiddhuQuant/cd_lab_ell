@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #1e1e1e;
+    color: #cccccc;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    overflow: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1e1e1e;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #424242;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-3 py-1.5 text-xs font-medium rounded transition-colors duration-150 focus:outline-none focus:ring-1 focus:ring-blue-500;
+  }
+
+  .btn-primary {
+    @apply btn bg-[#0078d4] hover:bg-[#106ebe] text-white;
+  }
+
+  .btn-secondary {
+    @apply btn bg-[#3c3c3c] hover:bg-[#4c4c4c] text-[#cccccc] border border-[#555];
+  }
+
+  .btn-danger {
+    @apply btn bg-transparent hover:bg-red-900/30 text-red-400 border border-red-800;
+  }
+
+  .panel-header {
+    @apply flex items-center gap-2 px-3 py-2 text-xs font-semibold uppercase tracking-wider text-[#858585] border-b border-[#3c3c3c] bg-[#252526];
+  }
+
+  .status-badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .badge-success {
+    @apply status-badge bg-emerald-900/40 text-emerald-400 border border-emerald-800/50;
+  }
+
+  .badge-error {
+    @apply status-badge bg-red-900/40 text-red-400 border border-red-800/50;
+  }
+
+  .badge-warning {
+    @apply status-badge bg-amber-900/40 text-amber-400 border border-amber-800/50;
+  }
+
+  .badge-info {
+    @apply status-badge bg-blue-900/40 text-blue-400 border border-blue-800/50;
+  }
+
+  .file-item {
+    @apply flex items-center gap-2 px-3 py-1.5 text-sm cursor-pointer rounded-none transition-colors;
+  }
+
+  .file-item:hover {
+    @apply bg-[#2a2d2e];
+  }
+
+  .file-item.active {
+    @apply bg-[#37373d] text-white;
+  }
+
+  .diagnostic-card {
+    @apply rounded border border-[#3c3c3c] bg-[#252526] p-3 mb-2 text-xs font-mono;
+  }
+}

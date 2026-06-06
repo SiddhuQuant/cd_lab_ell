@@ -1,0 +1,27 @@
+version: '3.9'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: fic-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - CHECKER_BIN=/checker/fortran-interface-checker
+    volumes:
+      # Mount the compiled checker binary if available
+      - ../build:/checker:ro
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: fic-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

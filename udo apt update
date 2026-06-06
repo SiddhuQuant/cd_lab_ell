@@ -1,0 +1,69 @@
+[32ma56[0m/resolute 1.3+dfsg-12build1 amd64
+  Motorola DSP56001 assembler
+
+[32mflang[0m/resolute 1:21.1.6-71 amd64
+  Fortran compiler
+
+[32mflang-17[0m/resolute 1:17.0.6-23ubuntu7 amd64
+  Fortran compiler
+
+[32mflang-18[0m/resolute 1:18.1.8-20ubuntu8 amd64
+  Fortran compiler
+
+[32mflang-19[0m/resolute 1:19.1.7-20ubuntu4 amd64
+  Fortran compiler
+
+[32mflang-20[0m/resolute 1:20.1.8-2ubuntu8 amd64
+  Fortran compiler
+
+[32mflang-21[0m/resolute 1:21.1.8-6ubuntu1 amd64
+  Fortran compiler
+
+[32mflang-22[0m/resolute 1:22.1.2-1ubuntu1 amd64
+  Fortran compiler
+
+[32mguitarix[0m/resolute 0.47.0+dfsg-2 amd64
+  Rock guitar amplifier for JACK
+
+[32mlibflang-17-dev[0m/resolute 1:17.0.6-23ubuntu7 amd64
+  Flang library - Development package
+
+[32mlibflang-18-dev[0m/resolute 1:18.1.8-20ubuntu8 amd64
+  Flang library - Development package
+
+[32mlibflang-19-dev[0m/resolute 1:19.1.7-20ubuntu4 amd64
+  Flang library - Development package
+
+[32mlibflang-20-dev[0m/resolute 1:20.1.8-2ubuntu8 amd64
+  Flang library - Development package
+
+[32mlibflang-21-dev[0m/resolute 1:21.1.8-6ubuntu1 amd64
+  Flang library - Development package
+
+[32mlibflang-22-dev[0m/resolute 1:22.1.2-1ubuntu1 amd64
+  Flang library - Development package
+
+[32mlibflang-dev[0m/resolute 1:21.1.6-71 amd64
+  Flang library - Development package
+
+[32mliblfortran-dev[0m/resolute 0.60.0-1 amd64
+  flang library - Development package.
+
+[32mmda-lv2[0m/resolute 1.2.10-2build2 amd64
+  Paul Kellett's MDA plugins ported to LV2
+
+[32mpd-lyonpotpourri[0m/resolute 3.0.2-1build1 amd64
+  potpourri of Pd objects for synthesizing with audio
+
+[32mpython3-gflanguages[0m/resolute 0.7.2-3 all
+  API for evaluating language support in the Google Fonts collection
+
+[32mrakarrack[0m/resolute 0.6.1-11 amd64
+  Simple and easy guitar effects processor for GNU/Linux
+
+[32mswh-lv2[0m/resolute 1.0.16+git20160519~repack0-4build2 amd64
+  Steve Harris's SWH plugins ported to LV2
+
+[32mswh-plugins[0m/resolute 0.4.17-3build2 amd64
+  Steve Harris's LADSPA plugins
+
